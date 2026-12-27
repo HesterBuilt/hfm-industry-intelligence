@@ -1,6 +1,13 @@
 {
-  "updated": "2026-12-27T13:13:12.399364+00:00",
+  "updated": "2026-12-27T22:14:35.678967+00:00",
   "articles": [
+    {
+      "category": "Business & Regulation",
+      "title": "Georgia Lawmakers Weigh Data Center Rules for 2027 - The Daily Signal",
+      "source": "The Daily Signal",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbHNrU3JWUDk4dkU1elBaX3QxUkxERVdCalNwUVZkVXNFWWRnMGF4eVBKQ1pnWXdIMmhoaFBFSzc2UXN5VEtNTDg1VnB4TEN6MjUwX1ZzWHZpQm9KenBoVzB0S3JCREpicUdBOHZmUjRhMFJCQm1BTEhFb1Q4Y2l0aWZoU21GcGJGbXRoN09jdw?oc=5",
+      "published": "2026-12-26T17:00:00+00:00"
+    },
     {
       "category": "Cabinetry & Materials",
       "title": "Tariffs Are Rewriting The Cabinet Trade With MasterBrand Stock In Focus - Simply Wall St",
@@ -16,6 +23,13 @@
       "published": "2026-12-22T13:59:24+00:00"
     },
     {
+      "category": "Design",
+      "title": "8 Kitchen Cabinet Styles Realtors Say Buyers No Longer Want - NewsBreak: Local News & Alerts",
+      "source": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTUpvQm8wZGJETVliSk9VcmtzZU9lYkNRak1iclZBX3Q5bC1Ga0JDTXdLUVEtaDdiQzIwQVR1SDU0eWlrUV96RmJ3MkdxeFRGSlRvX0wxNzFEdnpINmJLczVVYWhGREFNR1Z5Z2p3SVVEVU10cVUtdmxpSXFtcFhJeGl0WWxZOF93bDJMVVBSSDltU2lYWG5xREk2ZVJNMExPUE9jYTdRdTc1MzlpUjdXMm1tdWNVV0R4eS1nMkNld2ZKZU0?oc=5",
+      "published": "2026-12-19T20:56:09+00:00"
+    },
+    {
       "category": "Housing & Remodeling",
       "title": "Home renovation costs continue climbing, putting the squeeze on fix-and-flip investors - Scotsman Guide",
       "source": "Scotsman Guide",
@@ -28,13 +42,6 @@
       "source": "National Mortgage News",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdTNkOU9zOEJiRERsdmFCRkM2aFdoeEpQMDVIM2xDejRUbjdEajFGbXhHdW1lRjBJTWpiV3l2bTBXOURENlRiQTltdEl5ZDgzd3Y5c2hnWUkzajN4V3pNRktxR0lFaUFuZ2ItZGtsZjFTd3VUVEFva0hobjJFcEUwZmM3RW9Ya01zWU9sd2dRUUpVbXdReUYya3AyUmN1bHhhRkRrdw?oc=5",
       "published": "2026-12-18T20:17:14+00:00"
-    },
-    {
-      "category": "Marketing & SEO",
-      "title": "Newly Verified Business Listings May Take Up To 30 Days To Show Consistently In Google Search Results - Search Engine Roundtable",
-      "source": "Search Engine Roundtable",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZcUNKSDd2b19iUlI2UWdBOFJqa1JOSXkzQldZYkI5OXo1aE9Mb0VkM3dmMzFackc1SWs5Y0JoOVdSWmdDaFBGbEM2eWN0ZHA4VlF5X2tyUUcwMUNBV0ZGUnk2S04zd2ptZGxtMjZjNzF6TG9zcnRr?oc=5",
-      "published": "2026-12-17T12:21:00+00:00"
     },
     {
       "category": "Business & Regulation",
@@ -122,13 +129,6 @@
     },
     {
       "category": "Marketing & SEO",
-      "title": "Local SEO Tips: 7 Tactics To Rank Higher (2026) - Shopify",
-      "source": "Shopify",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOaGhmNVFRbVowcjJrY3FGUjl6S3dpdjBLNWtSb2NsNjItUldEZmExZTByZkpPR204QUNPRVh3LVhVbHZGbDc4bjhDbTJGUHJyeV94U0lPbTZjbk9feXJyZlExYWNsX1VJTTFqWXlGTHpwNklVLWlWeWVJYjZTZDFpenZIRDJLTEVnMF9lbHhYMFhycjNuWUFQdWc3RGNyS1gySHJfUVMyUQ?oc=5",
-      "published": "2026-12-02T08:00:00+00:00"
-    },
-    {
-      "category": "Marketing & SEO",
       "title": "From Meta to YouTube, here are the social platforms cracking down on AI slop - Business Insider",
       "source": "Business Insider",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMEYtN1llc0lDTWNpNU5GZVJDT0k1VnJzZTJMbVNlcmRrRmM2MVVqMHVPT1JoRWtyY2FxbS1GSFFxVjN2LTJGQS1tcFkxa1AyTFdISWFiTi1zdTJiMnh4UFBaQW5VWHpxRzBEVnBieS1nSG55MkVpRjMwRm9GNk9uMkZyajVzWjM3UjVzWk9jblRHdDZpb1B4Uk53WnpJT0ppZGZtVHVqNFRhRVk?oc=5",
@@ -168,13 +168,6 @@
       "source": "Tribute Archive",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBuT2lWdlQ5dk9CeFBMUDlNLVhSZTZJVm56QnR0a3ZncWZOQjUxdC1iTGdPR0dUU2Z2ZnRjaGpTVkp6V1N4NzQ1TVVIVHVjNEdKbW9xZk5TS3FaSUwzekIta0Y0SmRhR295dUFaREFPNlIweW44NW1LR3lDM1k?oc=5",
       "published": "2026-11-24T08:00:00+00:00"
-    },
-    {
-      "category": "Marketing & SEO",
-      "title": "Google Business Profile in numbers: over 292 million reviews blocked or removed and a 71% review share - SQ Magazine",
-      "source": "SQ Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1aREptN3R3d3QySEJXYzI4UWN1MFh4dWlKSTJKb1ZzY0pva05FRU5taS1Ibzd5X0hGMk9NbkdWQXpUZzlCbXRJN3IxR1FLLTlmZ1RCU0g5anBmLXh6dFJjZ25XTmtKZw?oc=5",
-      "published": "2026-11-22T08:00:00+00:00"
     },
     {
       "category": "Design",
