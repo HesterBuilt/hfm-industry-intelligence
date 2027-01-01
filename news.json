@@ -1,6 +1,13 @@
 {
-  "updated": "2027-01-01T06:50:32.534131+00:00",
+  "updated": "2027-01-01T19:50:43.035057+00:00",
   "articles": [
+    {
+      "category": "Cabinetry & Materials",
+      "title": "Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50% - Bloomberg",
+      "source": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ1VGOUhuVVRZblhiLTJIRGx6ckRyRjZtTmxlQkhZSEtIck9hZUlEbzh2N0pBMFpZdmFtT2x1Wl9xd0FKalc1dUlFOU9PTlBLeDJGbkl1dTBDWEN1ZzVuTndTRi1saHdhYlFZTF9yOTBrM3dVUWlfQzd6YjFtamRGZGdOdTZ1bFJybkFfLWlfdzF2clQ0X0dTM2NjZ3BUWmxnaEJxS0tZbnM?oc=5",
+      "published": "2027-01-01T05:04:00+00:00"
+    },
     {
       "category": "Housing & Remodeling",
       "title": "Freddie Mac Raises Small Renovation Loan Cap to 15% Jan. 25 - The Mortgage Reports",
@@ -44,10 +51,38 @@
       "published": "2026-12-17T12:21:00+00:00"
     },
     {
+      "category": "Housing & Remodeling",
+      "title": "3 Housing Dividend Stocks That Don’t Need a Housing Market Boom to Make Money - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ0pPNWZZWHRGemw4aGNaZUllX3B0UDJUUG93dzU2eFZHS1hmMUROZU1tOTUtSUdsYTU3bXA3YmY4d3lMT2J1VG1LVWREbnZaR2lyNzhYSHZfaDdyRkRVOUFpNE5oMzZmMkNoRklzSHdpY2RleWYtZE5LUlgzSkVNWjlXalhKeDlqYnRYRkdBbTlBT1M0dER5Tm50R190TWNQck5VQTMyVXFDMkJyemIzVm9YSHNSVm50Mk92NA?oc=5",
+      "published": "2026-12-17T08:00:00+00:00"
+    },
+    {
+      "category": "Business & Regulation",
+      "title": "Attorney explains legal reality between Georgia, federal hemp laws - WRDW",
+      "source": "WRDW",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZDBta0VWS3dKZjJiQ0xCRFJfSGlyM0RrTVQySHo5RExLMkFsN18xOF9LZWxvZEQ1SEJtZFJWTmppWDN4SVU3U2o4T1BoLUdBeVdEekxTc1V2d3JsVnR3aFY5TzdQdUtoZWh6dk9TaWZvdEJhU0I3aDRyMkRTeTNEU0tORWRpaDNjZUJWNDdkNXBQbGNvUzlEQjBBZDF1eVHSAbMBQVVfeXFMT3lQSEJISUYwU1RENmJZQzBEclhOUXc1dXNLbE02a08zVDNZRFBTSWpCWUtuVkxFdTB4UldnVjZBa2hxUG9ZMmpHQmdQZWIzTjFqc29pbTFibG90STBmdktLVlBTQzNXRGZ4aC0yVFBZcTg4Y3BOUUdENUZNaXpKVjlBQ19nVDdtQkRkemYxREtkR2pBU1Q4RVZiZ2lpSEYxaFJLd0JXVnY5LWhKcGRzM3VuLVE?oc=5",
+      "published": "2026-12-15T08:00:00+00:00"
+    },
+    {
+      "category": "Housing & Remodeling",
+      "title": "Home Improvement Market Size, Share, Report, 2034 - Fortune Business Insights",
+      "source": "Fortune Business Insights",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1uSUNxczV4eGpheUc5cXd0RkhCSHFfdWNNSWxXX2xVUEp5bHdlMEIzSWZfV2FHRk5uUnBoQVVhV0RqZC1TeWRXbjJzMTdXbjRfWjFCd0w5YVVIRnFsajl4QmUyQU5yUE5XMmVKSkFEd2FXQWlTMWsyOW93?oc=5",
+      "published": "2026-12-14T08:00:00+00:00"
+    },
+    {
       "category": "Cabinetry & Materials",
       "title": "Framing Lumber Prices - National Association of Home Builders | NAHB",
       "source": "National Association of Home Builders | NAHB",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQc2N2bmZFYXRfSlZkV3dtcTZEYlp0dUFJZ0xCaEd3NlJld0Z6M0dTRTBWOEpwTUxnQ2htWjllbVZUdXRIUDVibmpJMkhtU3c4akprN0NzeXU4X3hsU3FrZk5VUEZYdjV5VVpTU3lvLUFhTElKVmRuZEZNNDNYTDNDYXhNUjIwYmhtLXFsWDR6TnFYUjQxcjJ2bG9EMzBJYXJK?oc=5",
+      "published": "2026-12-14T08:00:00+00:00"
+    },
+    {
+      "category": "Marketing & SEO",
+      "title": "Social Media Logos: Official Downloads and Rules for Each - Digital Boom",
+      "source": "Digital Boom",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tV0NSQ2g1UWtFcHpBdGJxeEpmSkQwczBGYUJLME1CTlZ2NUpjZjY1ZUhBbDgxLXBNNE1maW1RZmZMX3RXdUh5WkF5dHFYUHg0cDAzVFEwd3ZqRThaUkdQUk1qME4?oc=5",
       "published": "2026-12-14T08:00:00+00:00"
     },
     {
@@ -56,6 +91,13 @@
       "source": "Woodworking Network",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTDI4cEl6STBDRVNCWFY3SElkemYzMmdnZlE4Y2o2R3RNZEhHenNTZHFBWnhaZV94djRWRHdhX2hPRVhMTC0tWEoxMWZDQnBRREZOdUtXa0JtYmgxeVowRWdPR0tzdktZT0s1eTFraUViY0dWMmJxR0w5M1hrcC1laDhFcEIxa1l4aDVGbU5Td0NQRXZMc1l2SXhkYUQ4blRtUS1ySy13NWZjLXJa?oc=5",
       "published": "2026-12-11T15:30:36+00:00"
+    },
+    {
+      "category": "Cabinetry & Materials",
+      "title": "Facing the New China Shock - Paul Krugman | Substack",
+      "source": "Paul Krugman | Substack",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBCZDUzWnFCQWxMemlMYXRHcEE2dFhjSmtJbU82aXN2VzNPakJBb0N3TnAwcThWa0trcGZaRk1sMnFIcF9UR05HeDU3Xzg0REdDZzhLVEtiMWRHMlpKVDhwR2pDZlpwekNFOUF1TUVR?oc=5",
+      "published": "2026-12-11T08:00:00+00:00"
     },
     {
       "category": "Marketing & SEO",
@@ -108,23 +150,9 @@
     },
     {
       "category": "Housing & Remodeling",
-      "title": "Home Improvement Market Size, Share, Report, 2034 - Fortune Business Insights",
-      "source": "Fortune Business Insights",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1uSUNxczV4eGpheUc5cXd0RkhCSHFfdWNNSWxXX2xVUEp5bHdlMEIzSWZfV2FHRk5uUnBoQVVhV0RqZC1TeWRXbjJzMTdXbjRfWjFCd0w5YVVIRnFsajl4QmUyQU5yUE5XMmVKSkFEd2FXQWlTMWsyOW93?oc=5",
-      "published": "2026-12-07T08:00:00+00:00"
-    },
-    {
-      "category": "Housing & Remodeling",
       "title": "Private Residential Construction Increases as Remodeling Rebounds - LBM Journal",
       "source": "LBM Journal",
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNVDRTcXNBOXN2WVlPYmoyVlhIRXJLMnhpeGVNTlZlQnpDaVdITnZPdDNKR1VCcml0MWN0NVl4RDhEQWtUWUZzYzlqd3FaWExUV0ZIa0NQcWc1QkFSbUxpOU1tMndheUZ4RDZRSk9hNkRmN1U2clo4ZTdiV2FRdUU0TE1jNHBlYmJqd01VOTZyZTZYelZZTUQ2RF85bUU5cHdzQ1BxNnZ6LXYwMy1vdjhqeVpDNDA0SDhtTzBVOTNPMEVUY1JVUXpmUVRSU1I4eVQ2NFBPMTFsV1Zzdjk3ZUtvMUVEV2tmV2lINGlNX2ZnckpxX0tQSHV6OFhpSTNzZW5RM1E?oc=5",
-      "published": "2026-12-03T08:00:00+00:00"
-    },
-    {
-      "category": "Housing & Remodeling",
-      "title": "AD&C Financing Survey - National Association of Home Builders | NAHB",
-      "source": "National Association of Home Builders | NAHB",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZTVtd0ZPOC1jSGhIdm5XSDNfdXFwMDZDb0RRblFOcXBXalE3TWRKNGdiYWxuTnZ5U3hJOXpaZ0VGUEcyQTMzLWVQVDJHQmRCYW0td1FPRm96dmtNMmdHekctajl4Q3IxeWd3aWp4aDIyV1dRX0VkRk4yVGw1dmc4bXozcHZxU20wSlNWaTdGOA?oc=5",
       "published": "2026-12-03T08:00:00+00:00"
     },
     {
@@ -231,20 +259,6 @@
       "source": "Woodworking Network",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN0x6Ul93Y0daWjZPSTVGYzJIZzZOZ3VFRUk5bjNWeFloUGFZN0JDUGpyQ0JHSTZSLXZwR1pVMUVfQTBPR2oyV0l1aWc2RjgzZW43UUpXSXNqNlprSjFRRTZwWG5WdjluSlpfZ3Rrakh1ZkJTbUlzOFprb2o0T1k3UHFLbUJnMEczbmVzSTJDVTF0aERLcTBvUF9OdGptZ3lpMkRtYnQxQS1QV1dVQW80QWRsTkZzemxaYzJaRGZmMkxIbEtF?oc=5",
       "published": "2026-11-17T08:00:00+00:00"
-    },
-    {
-      "category": "Housing & Remodeling",
-      "title": "Building Material Prices 10% Higher than a Year Ago - National Association of Home Builders | NAHB",
-      "source": "National Association of Home Builders | NAHB",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA2TGhVNUJkQVl2bzRoMEtGdmtLNVVRZFdmMXh2bjZDSzVSazZ0dU9xQl83YWEzeWRVckJxQ3ZkM0hWbUs4czVGOWo1a2hSbE9JSTFLZjAzZVlEblNuWTdGdUVNTzR6Z2hQMXFfUm5XNEpHZFZy?oc=5",
-      "published": "2026-11-16T08:00:00+00:00"
-    },
-    {
-      "category": "Marketing & SEO",
-      "title": "Stay in the Know: Keeping Up With Digital Marketing Trends - Business.com",
-      "source": "Business.com",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZTRWQzBTSUJFd2d2VXF4aWxSLWswaVQ5cUhaT2tBVE9GdVgwX3dhaFl6bmJkUWZsZE5sT0pKM1p3WEl4YnZTUUxjdll1b2RCZ0ZVMnc3NjJhTEJtSlFjOFN6NnV1ZkZzZXI5aFFjLWpxeDE0MjFOOW1uVFdJTVFldDJmT2QyZw?oc=5",
-      "published": "2026-11-16T08:00:00+00:00"
     }
   ]
 }
